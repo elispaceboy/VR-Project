@@ -8,14 +8,14 @@ public class TeleportationActivator : MonoBehaviour
 {
     [SerializeField] XRRayInteractor teleportInteractor;
     [SerializeField] InputActionProperty teleportActivatorAction;
-    
+
     // Start is called before the first frame update
     void Start()
     {
         teleportInteractor.gameObject.SetActive(false);
     }
 
-
+    //TODO: player should not be able to teleport while holding an item
     // Update is called once per frame
     void Update()
     {
@@ -27,5 +27,6 @@ public class TeleportationActivator : MonoBehaviour
         {
             teleportInteractor.gameObject.SetActive(true);
         }
+
     }
 }
